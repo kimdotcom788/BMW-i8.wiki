@@ -1,4 +1,4 @@
-****# BMW i8 có giá bán khởi điểm từ 136.500 USD (khoảng 3,1 tỷ đồng). Tuy nhiên, để về tới Việt Nam, qua nhiều thủ tục hành chính và nộp đầy đủ thuế, chiếc xe này có giá trị lên tới 7 tỷ đồng.
+# BMW i8 có giá bán khởi điểm từ 136.500 USD (khoảng 3,1 tỷ đồng). Tuy nhiên, để về tới Việt Nam, qua nhiều thủ tục hành chính và nộp đầy đủ thuế, chiếc xe này có giá trị lên tới 7 tỷ đồng.
 Mới đây, thông tin về một nam sinh sinh năm 1997 sở hữu một chiếc BMW i8, cùng dòng với siêu xe của thiếu gia Phan Thành, chồng sắp cưới Midu và nhiều đại gia khác khiến dư luận xôn xao tò mò.
 
 Trước đó, vào tháng 6, 2 chiếc BMW i8 đầu tiên về Việt Nam lần lượt thuộc sở hữu của bà chủ quán cà phê New Life Nguyễn Thị Phương Thúy, sinh năm 1983 tại TP HCM và chiếc còn lại thuộc sở hữu của thiếu gia Phan Thành – chồng sắp cưới hot girl Midu. Sau đó, có thêm nhiều chiếc BMW i8 cùng được đưa về Việt Nam.
